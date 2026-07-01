@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "_id": "9095e3d78a5d3c361902382d",
+      "userName": "Nguyễn Thế Hiển",
+      "email": "hien864@gmail.com",
+      "password": "thehien123",
+      "apiKey": "mern-$9095e3d78a5d3c361902382d$-$hien864@gmail.com$-$2ef98e343646fa102d36$"
+    },
+    {
+      "_id": "de516ebe02f863169c63becb",
+      "userName": "Lê Quốc Tuấn",
+      "email": "tuannguyen@student.edu.vn",
+      "password": "thehien123",
+      "apiKey": "mern-$de516ebe02f863169c63becb$-$tuannguyen@student.edu.vn$-$ea023c79288ec5bb9604$"
+    }
+  ],
+  "posts": [
+    {
+      "_id": "8cc72fa0fc5e71c9ad4bb961",
+      "userId": "9095e3d78a5d3c361902382d",
+      "content": "Hello World !!!",
+      "createdAt": "2026-07-01T14:51:30.720Z",
+      "updatedAt": "2026-07-01T14:51:30.720Z"
+    },
+    {
+      "_id": "bc28ecd6d0e3e2b31c539aad",
+      "userId": "de516ebe02f863169c63becb",
+      "content": "Good Night !!!",
+      "createdAt": "2026-07-01T14:52:08.670Z",
+      "updatedAt": "2026-07-01T14:52:08.670Z"
+    }
+  ]
+}

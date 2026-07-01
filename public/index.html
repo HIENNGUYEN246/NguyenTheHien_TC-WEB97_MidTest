@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web đăng bài</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ứng dụng chia sẻ bài viết</h1>
+  </header>
+  <main>
+    <section class="card" id="auth-section">
+      <div>
+        <h2>Đăng ký</h2>
+        <form id="register-form">
+          <input type="text" name="userName" placeholder="Tên người dùng" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="password" name="password" placeholder="Mật khẩu" required>
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+      <div>
+        <h2>Đăng nhập</h2>
+        <form id="login-form">
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="password" name="password" placeholder="Mật khẩu" required>
+          <button type="submit">Đăng nhập</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="card hidden" id="user-section">
+      <div class="user-info">
+        <h2>Xin chào, <span id="user-name"></span></h2>
+        <p>Email: <span id="user-email"></span></p>
+        <button id="logout-button">Đăng xuất</button>
+      </div>
+    </section>
+
+    <section class="card hidden" id="post-section">
+      <h2>Tạo bài viết mới</h2>
+      <form id="post-form">
+        <textarea name="content" placeholder="Nội dung bài viết" required></textarea>
+        <button type="submit">Đăng bài</button>
+      </form>
+    </section>
+
+    <section class="card" id="posts-list">
+      <h2>Danh sách bài viết</h2>
+      <div id="posts-container"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast hidden"></div>
+  <script src="main.js"></script>
+</body>
+</html>
